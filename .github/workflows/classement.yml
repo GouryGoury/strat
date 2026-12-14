@@ -41,6 +41,15 @@ jobs:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python promotions.py
 
+      # Recapitulatif par joueur de la semaine ecoulee, puis les regularites
+      # observees sur toutes les semaines archivees. Rien a publier tant que
+      # le journal est vide : le script s'arrete de lui-meme.
+      - name: Recapitulatif par joueur
+        if: always()
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python joueurs.py --hebdo --discord
+
       # deja_publie.json doit survivre d'une execution a l'autre, sinon le
       # classement serait republie chaque lundi.
       - name: Memoriser les saisons publiees

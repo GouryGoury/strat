@@ -64,7 +64,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add derniere_execution.txt message_simulateur.json \
                   message_relance.json bilan_publie.json \
-                  journal_projections || true
+                  journal_projections journal_joueurs || true
           git commit -m "suivi $(date -u +'%F %H:%M')" || exit 0
           git pull --rebase --autostash || true
           git push
