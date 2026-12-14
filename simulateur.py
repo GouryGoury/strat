@@ -138,6 +138,11 @@ F_RELANCE = os.path.join(DOSSIER, "message_relance.json")
 # Journal des projections : une ligne par passage, pour pouvoir confronter
 # ensuite nos previsions au resultat reel (voir bilan.py).
 D_JOURNAL = os.path.join(DOSSIER, "journal_projections")
+# Releve par joueur, un fichier par journee de guerre. decksUsedToday etant
+# cumulatif dans la journee, le dernier passage avant la bascule contient le
+# decompte definitif : c'est ce qui permet de savoir, apres coup, quel jour
+# un joueur a laisse filer des combats.
+D_JOUEURS = os.path.join(DOSSIER, "journal_joueurs")
 # Salon ou paraissent les joueurs a relancer (a defaut : salon du classement,
 # puis salon principal)
 F_WEBHOOK_RELANCE = os.path.join(DOSSIER, "discord_webhook_relance.txt")
@@ -1268,6 +1273,56 @@ def noter_projections(data, clans):
         print("Journal non ecrit : {}".format(e))
 
 
+def noter_joueurs(data, clan_brut, projection):
+    """Archive le detail par joueur de la journee en cours.
+
+    Un seul fichier par journee, reecrit a chaque passage. On conserve le
+    maximum observe pour chaque compteur : un relevé tardif ne peut donc pas
+    effacer un relevé plus avance, et une journee suivie partiellement reste
+    exploitable."""
+    try:
+        os.makedirs(D_JOUEURS, exist_ok=True)
+        chemin = os.path.join(D_JOUEURS, "s{}p{}.json".format(
+            data.get("sectionIndex"), data.get("periodIndex")))
+        ancien = charger_json(chemin, {}) or {}
+        connus = {j["tag"]: j for j in ancien.get("joueurs", [])}
+
+        membres = {m.get("tag"): m.get("name", "?")
+                   for m in membres_clan(projection["tag"]) if m.get("tag")}
+        vus = {p["tag"]: p for p in (clan_brut.get("participants") or [])}
+
+        joueurs = []
+        for tag in set(list(membres) + [t for t, p in vus.items()
+                                        if (p.get("decksUsedToday") or 0) > 0]):
+            p = vus.get(tag, {})
+            precedent = connus.get(tag, {})
+            joueurs.append({
+                "tag": tag,
+                "nom": membres.get(tag) or p.get("name", "?"),
+                "membre": tag in membres,
+                "joues": max(p.get("decksUsedToday") or 0,
+                             precedent.get("joues", 0)),
+                "decks_semaine": max(p.get("decksUsed") or 0,
+                                     precedent.get("decks_semaine", 0)),
+                "fame_semaine": max(p.get("fame") or 0,
+                                    precedent.get("fame_semaine", 0)),
+                "repa_semaine": max(p.get("repairPoints") or 0,
+                                    precedent.get("repa_semaine", 0)),
+            })
+        joueurs.sort(key=lambda j: j["nom"].lower())
+        sauver_json(chemin, {
+            "semaine": (data.get("sectionIndex", 0) or 0) + 1,
+            "section": data.get("sectionIndex"),
+            "periode": data.get("periodIndex"),
+            "colisee": bool(projection.get("colisee")),
+            "maj": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "reste_min": int(temps_restant().total_seconds() / 60),
+            "joueurs": joueurs,
+        })
+    except Exception as e:                    # ne doit jamais bloquer le suivi
+        print("Releve par joueur non ecrit : {}".format(e))
+
+
 def fin_locale_str(data):
     return heure_fr(datetime.now(timezone.utc)
                     + temps_restant()).strftime("%Hh%M")
@@ -1317,6 +1372,8 @@ def un_passage(args):
 
     if not args.sans_journal:
         noter_projections(data, clans)
+        if nous is not None:
+            noter_joueurs(data, bruts_par_tag[nous["tag"].lstrip("#")], nous)
 
     message, image = construire_message(data, clans, large=args.large,
                                         sans_image=args.sans_image)
