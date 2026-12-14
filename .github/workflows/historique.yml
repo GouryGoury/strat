@@ -1,0 +1,43 @@
+name: Historique joueur
+
+# Lancement a la demande depuis l'onglet Actions : "Run workflow", on remplit
+# les champs, et la reponse part sur Discord. Les releves quotidiens sont
+# ceux que le suivi depose dans journal_joueurs/.
+on:
+  workflow_dispatch:
+    inputs:
+      joueur:
+        description: "Nom du joueur (laisser vide pour la liste des combats manques)"
+        required: false
+        default: ""
+      semaine:
+        description: "Semaine a examiner (vide = la derniere relevee)"
+        required: false
+        default: ""
+      parfaites:
+        description: "Classement des journees a 900 points"
+        type: boolean
+        default: false
+
+jobs:
+  historique:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Repondre sur Discord
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          JOUEUR: ${{ inputs.joueur }}
+          SEMAINE: ${{ inputs.semaine }}
+          PARFAITES: ${{ inputs.parfaites }}
+        run: |
+          ARGS="--discord"
+          if [ -n "$JOUEUR" ];  then ARGS="$ARGS --joueur \"$JOUEUR\""; fi
+          if [ -n "$SEMAINE" ]; then ARGS="$ARGS --semaine $SEMAINE"; fi
+          if [ "$PARFAITES" = "true" ]; then ARGS="$ARGS --parfaites"; fi
+          eval python joueurs.py $ARGS
