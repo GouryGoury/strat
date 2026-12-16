@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 9,
  "colisee": false,
- "maj": "2026-12-16T13:00:19+00:00",
- "reste_min": 1244,
+ "maj": "2026-12-16T21:34:56+00:00",
+ "reste_min": 730,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -109,7 +109,7 @@
    "tag": "#YYY9VCCRP",
    "nom": "gourygoury",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -352,7 +352,7 @@
    "tag": "#2YQGJP8VP",
    "nom": "Venom",
    "membre": true,
-   "joues": 1,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -388,7 +388,7 @@
    "tag": "#82GV8P0PJ",
    "nom": "yumi",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -397,7 +397,7 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
