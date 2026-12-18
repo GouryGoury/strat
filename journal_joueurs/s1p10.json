@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 10,
  "colisee": false,
- "maj": "2026-12-17T20:10:55+00:00",
- "reste_min": 814,
+ "maj": "2026-12-18T00:03:07+00:00",
+ "reste_min": 581,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -28,9 +28,9 @@
    "tag": "#LYLLCLLL0",
    "nom": "Baba Bybel",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 3,
+   "decks_semaine": 3,
+   "fame_semaine": 700,
    "repa_semaine": 0
   },
   {
@@ -73,9 +73,9 @@
    "tag": "#99VVVPLUG",
    "nom": "donovanlebgdu84",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 1,
-   "fame_semaine": 100,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 700,
    "repa_semaine": 0
   },
   {
@@ -109,18 +109,18 @@
    "tag": "#YYY9VCCRP",
    "nom": "gourygoury",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 3,
-   "fame_semaine": 600,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 700,
    "repa_semaine": 0
   },
   {
    "tag": "#8C9RVPG2P",
    "nom": "greg313",
    "membre": true,
-   "joues": 2,
-   "decks_semaine": 2,
-   "fame_semaine": 200,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 600,
    "repa_semaine": 0
   },
   {
@@ -154,9 +154,9 @@
    "tag": "#JJ09289Q",
    "nom": "John",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 900,
    "repa_semaine": 0
   },
   {
@@ -280,9 +280,9 @@
    "tag": "#YGG08YRJU",
    "nom": "Piro",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 2,
+   "decks_semaine": 2,
+   "fame_semaine": 200,
    "repa_semaine": 0
   },
   {
@@ -316,9 +316,9 @@
    "tag": "#9RQRQ0U8",
    "nom": "skeull2a",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 3,
+   "decks_semaine": 3,
+   "fame_semaine": 600,
    "repa_semaine": 0
   },
   {
@@ -343,18 +343,18 @@
    "tag": "#2Q8U99YQU",
    "nom": "Tsurugaisu",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 3,
-   "fame_semaine": 400,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 600,
    "repa_semaine": 0
   },
   {
    "tag": "#Y802U90V",
    "nom": "uNik",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 1,
-   "fame_semaine": 100,
+   "joues": 2,
+   "decks_semaine": 2,
+   "fame_semaine": 300,
    "repa_semaine": 0
   },
   {
@@ -379,18 +379,18 @@
    "tag": "#PR2YC88LP",
    "nom": "WutWutWut",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 900,
    "repa_semaine": 0
   },
   {
    "tag": "#PLVQR9V8C",
    "nom": "ytt",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 800,
    "repa_semaine": 0
   },
   {
