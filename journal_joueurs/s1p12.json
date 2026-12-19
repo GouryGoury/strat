@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 12,
  "colisee": false,
- "maj": "2026-12-19T17:59:03+00:00",
- "reste_min": 945,
+ "maj": "2026-12-19T20:56:29+00:00",
+ "reste_min": 768,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -19,9 +19,9 @@
    "tag": "#8UR8JQ2VL",
    "nom": "ASIK57",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1300,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 2100,
    "repa_semaine": 0
   },
   {
@@ -73,9 +73,9 @@
    "tag": "#99VVVPLUG",
    "nom": "donovanlebgdu84",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 9,
-   "fame_semaine": 1450,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 1750,
    "repa_semaine": 0
   },
   {
@@ -118,18 +118,18 @@
    "tag": "#8C9RVPG2P",
    "nom": "greg313",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1100,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 1500,
    "repa_semaine": 0
   },
   {
    "tag": "#9V2RUPG",
    "nom": "GROSSAK",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1500,
+   "joues": 1,
+   "decks_semaine": 9,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
@@ -298,9 +298,9 @@
    "tag": "#U8PPLLCQP",
    "nom": "PiroO",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1600,
+   "joues": 1,
+   "decks_semaine": 9,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
