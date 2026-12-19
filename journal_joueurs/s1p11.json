@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 11,
  "colisee": false,
- "maj": "2026-12-18T22:33:21+00:00",
- "reste_min": 671,
+ "maj": "2026-12-19T01:48:06+00:00",
+ "reste_min": 476,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -127,9 +127,9 @@
    "tag": "#9V2RUPG",
    "nom": "GROSSAK",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1500,
    "repa_semaine": 0
   },
   {
@@ -280,9 +280,9 @@
    "tag": "#YGG08YRJU",
    "nom": "Piro",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 5,
-   "fame_semaine": 600,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1200,
    "repa_semaine": 0
   },
   {
