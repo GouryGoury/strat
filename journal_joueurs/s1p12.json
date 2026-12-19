@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 12,
  "colisee": false,
- "maj": "2026-12-19T20:56:29+00:00",
- "reste_min": 768,
+ "maj": "2026-12-19T23:41:24+00:00",
+ "reste_min": 603,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -109,9 +109,9 @@
    "tag": "#YYY9VCCRP",
    "nom": "gourygoury",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1100,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 1750,
    "repa_semaine": 0
   },
   {
@@ -127,9 +127,9 @@
    "tag": "#9V2RUPG",
    "nom": "GROSSAK",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 9,
-   "fame_semaine": 1700,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 2400,
    "repa_semaine": 0
   },
   {
@@ -181,9 +181,9 @@
    "tag": "#8YRP0QL8",
    "nom": "kyuupi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1450,
+   "joues": 3,
+   "decks_semaine": 11,
+   "fame_semaine": 2050,
    "repa_semaine": 0
   },
   {
@@ -208,9 +208,9 @@
    "tag": "#VPQ00UCP2",
    "nom": "Lennybar2",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1000,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 1400,
    "repa_semaine": 0
   },
   {
