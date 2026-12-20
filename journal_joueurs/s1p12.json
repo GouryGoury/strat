@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 12,
  "colisee": false,
- "maj": "2026-12-20T02:53:43+00:00",
- "reste_min": 411,
+ "maj": "2026-12-20T09:44:59+00:00",
+ "reste_min": 0,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -37,9 +37,9 @@
    "tag": "#VQU02QPY",
    "nom": "bAtbXn",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1700,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 2500,
    "repa_semaine": 0
   },
   {
@@ -154,9 +154,9 @@
    "tag": "#JJ09289Q",
    "nom": "John",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1700,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 2350,
    "repa_semaine": 0
   },
   {
@@ -271,9 +271,9 @@
    "tag": "#88900UJ8L",
    "nom": "nomekops",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 7,
-   "fame_semaine": 1500,
+   "joues": 4,
+   "decks_semaine": 11,
+   "fame_semaine": 2300,
    "repa_semaine": 0
   },
   {
@@ -334,9 +334,9 @@
    "tag": "#8VQQ0LC9",
    "nom": "shouls64",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1450,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 1950,
    "repa_semaine": 0
   },
   {
@@ -442,9 +442,9 @@
    "tag": "#LRRYCL8L",
    "nom": "⚡️Raptor⚡️",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 8,
-   "fame_semaine": 1400,
+   "joues": 4,
+   "decks_semaine": 12,
+   "fame_semaine": 2200,
    "repa_semaine": 0
   },
   {
