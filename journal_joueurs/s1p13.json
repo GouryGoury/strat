@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 13,
  "colisee": false,
- "maj": "2026-12-20T19:04:47+00:00",
- "reste_min": 880,
+ "maj": "2026-12-20T22:58:20+00:00",
+ "reste_min": 646,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -19,9 +19,9 @@
    "tag": "#8UR8JQ2VL",
    "nom": "ASIK57",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 15,
-   "fame_semaine": 2500,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2700,
    "repa_semaine": 0
   },
   {
@@ -46,18 +46,18 @@
    "tag": "#28Q9U0R0Y",
    "nom": "Charlot34",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2150,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2950,
    "repa_semaine": 0
   },
   {
    "tag": "#JCQ8GU2Y",
    "nom": "coco",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 1600,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2100,
    "repa_semaine": 0
   },
   {
@@ -154,9 +154,9 @@
    "tag": "#JJ09289Q",
    "nom": "John",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2350,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 3050,
    "repa_semaine": 0
   },
   {
@@ -226,18 +226,18 @@
    "tag": "#YV2CLPU9Q",
    "nom": "Loline",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 15,
-   "fame_semaine": 2350,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2450,
    "repa_semaine": 0
   },
   {
    "tag": "#PJCLVYCPG",
    "nom": "Maximus",
    "membre": true,
-   "joues": 2,
-   "decks_semaine": 14,
-   "fame_semaine": 2300,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2700,
    "repa_semaine": 0
   },
   {
@@ -406,9 +406,9 @@
    "tag": "#PR2YC88LP",
    "nom": "WutWutWut",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 15,
-   "fame_semaine": 2650,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2850,
    "repa_semaine": 0
   },
   {
@@ -433,9 +433,9 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2500,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 3300,
    "repa_semaine": 0
   },
   {
