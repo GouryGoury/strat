@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 13,
  "colisee": false,
- "maj": "2026-12-21T01:48:53+00:00",
- "reste_min": 476,
+ "maj": "2026-12-21T09:44:30+00:00",
+ "reste_min": 0,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -37,9 +37,9 @@
    "tag": "#VQU02QPY",
    "nom": "bAtbXn",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2500,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 3050,
    "repa_semaine": 0
   },
   {
@@ -181,9 +181,9 @@
    "tag": "#8YRP0QL8",
    "nom": "kyuupi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2150,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2950,
    "repa_semaine": 0
   },
   {
@@ -271,9 +271,9 @@
    "tag": "#88900UJ8L",
    "nom": "nomekops",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 11,
-   "fame_semaine": 2300,
+   "joues": 4,
+   "decks_semaine": 15,
+   "fame_semaine": 3100,
    "repa_semaine": 0
   },
   {
@@ -334,9 +334,9 @@
    "tag": "#8VQQ0LC9",
    "nom": "shouls64",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 1950,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2350,
    "repa_semaine": 0
   },
   {
@@ -361,9 +361,9 @@
    "tag": "#9LGLUURCJ",
    "nom": "Tonton Viou",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2050,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2750,
    "repa_semaine": 0
   },
   {
@@ -379,9 +379,9 @@
    "tag": "#Y802U90V",
    "nom": "uNik",
    "membre": true,
-   "joues": 2,
-   "decks_semaine": 13,
-   "fame_semaine": 1900,
+   "joues": 4,
+   "decks_semaine": 15,
+   "fame_semaine": 2200,
    "repa_semaine": 0
   },
   {
@@ -424,9 +424,9 @@
    "tag": "#82GV8P0PJ",
    "nom": "yumi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2050,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2600,
    "repa_semaine": 0
   },
   {
@@ -442,18 +442,18 @@
    "tag": "#LRRYCL8L",
    "nom": "⚡️Raptor⚡️",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2200,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2850,
    "repa_semaine": 0
   },
   {
    "tag": "#9PQUGCVGJ",
    "nom": "⭐️Choco⭐️",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 1900,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2550,
    "repa_semaine": 0
   }
  ]
