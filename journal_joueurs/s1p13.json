@@ -3,8 +3,8 @@
  "section": 1,
  "periode": 13,
  "colisee": false,
- "maj": "2026-12-20T22:58:20+00:00",
- "reste_min": 646,
+ "maj": "2026-12-21T01:48:53+00:00",
+ "reste_min": 476,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -91,9 +91,9 @@
    "tag": "#89J8CVC2",
    "nom": "FrostShadow59",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2200,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 3100,
    "repa_semaine": 0
   },
   {
