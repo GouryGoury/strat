@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 15,
  "colisee": false,
- "maj": "2026-12-22T16:20:44+00:00",
- "reste_min": 1044,
+ "maj": "2026-12-22T21:45:22+00:00",
+ "reste_min": 719,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -91,7 +91,7 @@
    "tag": "#89J8CVC2",
    "nom": "FrostShadow59",
    "membre": true,
-   "joues": 0,
+   "joues": 2,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -406,7 +406,7 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
