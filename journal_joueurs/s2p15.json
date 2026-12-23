@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 15,
  "colisee": false,
- "maj": "2026-12-23T01:53:11+00:00",
- "reste_min": 471,
+ "maj": "2026-12-23T09:44:23+00:00",
+ "reste_min": 0,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -189,15 +189,6 @@
   {
    "tag": "#J8LV2PUL",
    "nom": "lennybar",
-   "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
-   "repa_semaine": 0
-  },
-  {
-   "tag": "#VPQ00UCP2",
-   "nom": "Lennybar2",
    "membre": true,
    "joues": 0,
    "decks_semaine": 0,
