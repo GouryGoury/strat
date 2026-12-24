@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 16,
  "colisee": false,
- "maj": "2026-12-23T21:43:37+00:00",
- "reste_min": 721,
+ "maj": "2026-12-24T02:05:08+00:00",
+ "reste_min": 459,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -208,7 +208,7 @@
    "tag": "#YV2CLPU9Q",
    "nom": "Loline",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
