@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 17,
  "colisee": false,
- "maj": "2026-12-24T21:45:47+00:00",
- "reste_min": 719,
+ "maj": "2026-12-25T01:59:54+00:00",
+ "reste_min": 465,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -19,9 +19,9 @@
    "tag": "#8UR8JQ2VL",
    "nom": "ASIK57",
    "membre": true,
-   "joues": 2,
-   "decks_semaine": 2,
-   "fame_semaine": 200,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 600,
    "repa_semaine": 0
   },
   {
@@ -154,9 +154,9 @@
    "tag": "#JJ09289Q",
    "nom": "John",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 500,
    "repa_semaine": 0
   },
   {
@@ -175,6 +175,15 @@
    "joues": 4,
    "decks_semaine": 4,
    "fame_semaine": 550,
+   "repa_semaine": 0
+  },
+  {
+   "tag": "#QP8J0YLJ",
+   "nom": "La Forteresse",
+   "membre": true,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 700,
    "repa_semaine": 0
   },
   {
@@ -208,9 +217,9 @@
    "tag": "#89RLY98L",
    "nom": "level1",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 700,
    "repa_semaine": 0
   },
   {
@@ -406,18 +415,18 @@
    "tag": "#82GV8P0PJ",
    "nom": "yumi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 800,
    "repa_semaine": 0
   },
   {
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 800,
    "repa_semaine": 0
   },
   {
