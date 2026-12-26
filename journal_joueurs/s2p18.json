@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 18,
  "colisee": false,
- "maj": "2026-12-26T01:55:45+00:00",
- "reste_min": 469,
+ "maj": "2026-12-26T09:44:30+00:00",
+ "reste_min": 0,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -37,9 +37,9 @@
    "tag": "#VQU02QPY",
    "nom": "bAtbXn",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
@@ -64,9 +64,9 @@
    "tag": "#QR8R8JGUR",
    "nom": "dangmar68",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1800,
    "repa_semaine": 0
   },
   {
@@ -289,9 +289,9 @@
    "tag": "#88900UJ8L",
    "nom": "nomekops",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 650,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1150,
    "repa_semaine": 0
   },
   {
@@ -307,18 +307,18 @@
    "tag": "#YGG08YRJU",
    "nom": "Piro",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 5,
-   "fame_semaine": 700,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1100,
    "repa_semaine": 0
   },
   {
    "tag": "#U8PPLLCQP",
    "nom": "PiroO",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 550,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1350,
    "repa_semaine": 0
   },
   {
@@ -343,18 +343,18 @@
    "tag": "#8VQQ0LC9",
    "nom": "shouls64",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 650,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1300,
    "repa_semaine": 0
   },
   {
    "tag": "#9RQRQ0U8",
    "nom": "skeull2a",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 400,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1050,
    "repa_semaine": 0
   },
   {
@@ -370,9 +370,9 @@
    "tag": "#9LGLUURCJ",
    "nom": "Tonton Viou",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1600,
    "repa_semaine": 0
   },
   {
