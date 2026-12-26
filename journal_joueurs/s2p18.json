@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 18,
  "colisee": false,
- "maj": "2026-12-25T21:45:55+00:00",
- "reste_min": 719,
+ "maj": "2026-12-26T01:55:45+00:00",
+ "reste_min": 469,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -19,9 +19,9 @@
    "tag": "#8UR8JQ2VL",
    "nom": "ASIK57",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 600,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1100,
    "repa_semaine": 0
   },
   {
@@ -127,9 +127,9 @@
    "tag": "#9V2RUPG",
    "nom": "GROSSAK",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1500,
    "repa_semaine": 0
   },
   {
@@ -145,18 +145,18 @@
    "tag": "#LC9UCP0C",
    "nom": "Hoku-baby",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 600,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1200,
    "repa_semaine": 0
   },
   {
    "tag": "#JJ09289Q",
    "nom": "John",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1300,
    "repa_semaine": 0
   },
   {
@@ -190,9 +190,9 @@
    "tag": "#QP8J0YLJ",
    "nom": "La Forteresse",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 700,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1500,
    "repa_semaine": 0
   },
   {
@@ -325,9 +325,9 @@
    "tag": "#808QJ89C",
    "nom": "Poke Boy",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1600,
    "repa_semaine": 0
   },
   {
@@ -388,9 +388,9 @@
    "tag": "#Y802U90V",
    "nom": "uNik",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 7,
-   "fame_semaine": 1200,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1300,
    "repa_semaine": 0
   },
   {
@@ -424,27 +424,27 @@
    "tag": "#PLVQR9V8C",
    "nom": "ytt",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 900,
    "repa_semaine": 0
   },
   {
    "tag": "#82GV8P0PJ",
    "nom": "yumi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1600,
    "repa_semaine": 0
   },
   {
