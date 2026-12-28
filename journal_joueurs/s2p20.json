@@ -3,8 +3,8 @@
  "section": 2,
  "periode": 20,
  "colisee": false,
- "maj": "2026-12-27T21:42:47+00:00",
- "reste_min": 722,
+ "maj": "2026-12-28T01:50:28+00:00",
+ "reste_min": 474,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -19,9 +19,9 @@
    "tag": "#8UR8JQ2VL",
    "nom": "ASIK57",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 1600,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2400,
    "repa_semaine": 0
   },
   {
@@ -109,18 +109,18 @@
    "tag": "#YYY9VCCRP",
    "nom": "gourygoury",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 1650,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2300,
    "repa_semaine": 0
   },
   {
    "tag": "#8C9RVPG2P",
    "nom": "greg313",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 15,
-   "fame_semaine": 2750,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2950,
    "repa_semaine": 0
   },
   {
@@ -145,18 +145,18 @@
    "tag": "#LC9UCP0C",
    "nom": "Hoku-baby",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 13,
-   "fame_semaine": 2100,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2600,
    "repa_semaine": 0
   },
   {
    "tag": "#JJ09289Q",
    "nom": "John",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 1800,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2500,
    "repa_semaine": 0
   },
   {
@@ -433,9 +433,9 @@
    "tag": "#82GV8P0PJ",
    "nom": "yumi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 12,
-   "fame_semaine": 2200,
+   "joues": 4,
+   "decks_semaine": 16,
+   "fame_semaine": 2900,
    "repa_semaine": 0
   },
   {
