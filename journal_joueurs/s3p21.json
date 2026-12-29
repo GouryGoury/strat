@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 21,
  "colisee": false,
- "maj": "2026-12-28T20:29:29+00:00",
- "reste_min": 795,
+ "maj": "2026-12-29T03:19:52+00:00",
+ "reste_min": 385,
  "joueurs": [
   {
    "tag": "#P8JVYUYQR",
@@ -91,7 +91,7 @@
    "tag": "#89J8CVC2",
    "nom": "FrostShadow59",
    "membre": true,
-   "joues": 3,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -235,7 +235,7 @@
    "tag": "#YV2CLPU9Q",
    "nom": "Loline",
    "membre": true,
-   "joues": 1,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -243,15 +243,6 @@
   {
    "tag": "#PJCLVYCPG",
    "nom": "Maximus",
-   "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
-   "repa_semaine": 0
-  },
-  {
-   "tag": "#PYYYC280C",
-   "nom": "MICKBOUT",
    "membre": true,
    "joues": 0,
    "decks_semaine": 0,
@@ -433,7 +424,7 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
+   "joues": 3,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
