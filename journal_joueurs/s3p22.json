@@ -3,9 +3,18 @@
  "section": 3,
  "periode": 22,
  "colisee": false,
- "maj": "2026-12-29T11:51:36+00:00",
- "reste_min": 1313,
+ "maj": "2026-12-29T19:25:19+00:00",
+ "reste_min": 859,
  "joueurs": [
+  {
+   "tag": "#GV90YRQCV",
+   "nom": "_BlackSky_",
+   "membre": true,
+   "joues": 0,
+   "decks_semaine": 0,
+   "fame_semaine": 0,
+   "repa_semaine": 0
+  },
   {
    "tag": "#P8JVYUYQR",
    "nom": "Angmar68",
@@ -91,7 +100,7 @@
    "tag": "#89J8CVC2",
    "nom": "FrostShadow59",
    "membre": true,
-   "joues": 2,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -289,7 +298,7 @@
    "tag": "#YGG08YRJU",
    "nom": "Piro",
    "membre": true,
-   "joues": 0,
+   "joues": 1,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -361,7 +370,7 @@
    "tag": "#2YQGJP8VP",
    "nom": "Venom",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -406,7 +415,7 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
