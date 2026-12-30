@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 23,
  "colisee": false,
- "maj": "2026-12-30T16:42:26+00:00",
- "reste_min": 1022,
+ "maj": "2026-12-30T22:36:13+00:00",
+ "reste_min": 668,
  "joueurs": [
   {
    "tag": "#GV90YRQCV",
@@ -100,7 +100,7 @@
    "tag": "#89J8CVC2",
    "nom": "FrostShadow59",
    "membre": true,
-   "joues": 3,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -136,7 +136,7 @@
    "tag": "#9V2RUPG",
    "nom": "GROSSAK",
    "membre": true,
-   "joues": 0,
+   "joues": 3,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -234,6 +234,15 @@
   {
    "tag": "#PJCLVYCPG",
    "nom": "Maximus",
+   "membre": true,
+   "joues": 0,
+   "decks_semaine": 0,
+   "fame_semaine": 0,
+   "repa_semaine": 0
+  },
+  {
+   "tag": "#VLC8JGP9C",
+   "nom": "MEHRDAD",
    "membre": true,
    "joues": 0,
    "decks_semaine": 0,
@@ -361,7 +370,7 @@
    "tag": "#Y802U90V",
    "nom": "uNik",
    "membre": true,
-   "joues": 1,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -415,7 +424,7 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
