@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 22,
  "colisee": false,
- "maj": "2026-12-29T19:25:19+00:00",
- "reste_min": 859,
+ "maj": "2026-12-30T01:01:09+00:00",
+ "reste_min": 523,
  "joueurs": [
   {
    "tag": "#GV90YRQCV",
@@ -63,6 +63,15 @@
   {
    "tag": "#JCQ8GU2Y",
    "nom": "coco",
+   "membre": true,
+   "joues": 0,
+   "decks_semaine": 0,
+   "fame_semaine": 0,
+   "repa_semaine": 0
+  },
+  {
+   "tag": "#RL9VJ0U98",
+   "nom": "Coolpro_21",
    "membre": true,
    "joues": 0,
    "decks_semaine": 0,
@@ -226,7 +235,7 @@
    "tag": "#YV2CLPU9Q",
    "nom": "Loline",
    "membre": true,
-   "joues": 0,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
