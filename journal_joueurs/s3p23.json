@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 23,
  "colisee": false,
- "maj": "2026-12-30T22:36:13+00:00",
- "reste_min": 668,
+ "maj": "2026-12-31T03:15:58+00:00",
+ "reste_min": 389,
  "joueurs": [
   {
    "tag": "#GV90YRQCV",
@@ -118,7 +118,7 @@
    "tag": "#YYY9VCCRP",
    "nom": "gourygoury",
    "membre": true,
-   "joues": 1,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
@@ -136,7 +136,7 @@
    "tag": "#9V2RUPG",
    "nom": "GROSSAK",
    "membre": true,
-   "joues": 3,
+   "joues": 4,
    "decks_semaine": 0,
    "fame_semaine": 0,
    "repa_semaine": 0
