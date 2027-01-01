@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 24,
  "colisee": true,
- "maj": "2027-01-01T01:01:47+00:00",
- "reste_min": 523,
+ "maj": "2027-01-01T09:44:30+00:00",
+ "reste_min": 0,
  "joueurs": [
   {
    "tag": "#GV90YRQCV",
@@ -55,9 +55,9 @@
    "tag": "#28Q9U0R0Y",
    "nom": "Charlot34",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 650,
    "repa_semaine": 0
   },
   {
@@ -127,9 +127,9 @@
    "tag": "#8C9RVPG2P",
    "nom": "greg313",
    "membre": true,
-   "joues": 3,
-   "decks_semaine": 3,
-   "fame_semaine": 300,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 500,
    "repa_semaine": 0
   },
   {
@@ -289,9 +289,9 @@
    "tag": "#YGG08YRJU",
    "nom": "Piro",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 650,
    "repa_semaine": 0
   },
   {
@@ -316,9 +316,9 @@
    "tag": "#8VQQ0LC9",
    "nom": "shouls64",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 500,
    "repa_semaine": 0
   },
   {
@@ -424,9 +424,9 @@
    "tag": "#LRRYCL8L",
    "nom": "⚡️Raptor⚡️",
    "membre": true,
-   "joues": 2,
-   "decks_semaine": 2,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 900,
    "repa_semaine": 0
   }
  ]
