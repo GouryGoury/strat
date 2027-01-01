@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 25,
  "colisee": true,
- "maj": "2027-01-01T17:49:56+00:00",
- "reste_min": 955,
+ "maj": "2027-01-01T23:00:59+00:00",
+ "reste_min": 644,
  "joueurs": [
   {
    "tag": "#GV90YRQCV",
@@ -64,9 +64,9 @@
    "tag": "#JCQ8GU2Y",
    "nom": "coco",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 5,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1350,
    "repa_semaine": 0
   },
   {
@@ -82,9 +82,9 @@
    "tag": "#99VVVPLUG",
    "nom": "donovanlebgdu84",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 400,
+   "joues": 1,
+   "decks_semaine": 5,
+   "fame_semaine": 500,
    "repa_semaine": 0
   },
   {
@@ -100,9 +100,9 @@
    "tag": "#89J8CVC2",
    "nom": "FrostShadow59",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
@@ -127,9 +127,9 @@
    "tag": "#8C9RVPG2P",
    "nom": "greg313",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1150,
    "repa_semaine": 0
   },
   {
@@ -199,9 +199,9 @@
    "tag": "#J8LV2PUL",
    "nom": "lennybar",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1450,
    "repa_semaine": 0
   },
   {
@@ -226,45 +226,45 @@
    "tag": "#YV2CLPU9Q",
    "nom": "Loline",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 5,
-   "fame_semaine": 1000,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1450,
    "repa_semaine": 0
   },
   {
    "tag": "#PJCLVYCPG",
    "nom": "Maximus",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 0,
-   "fame_semaine": 0,
+   "joues": 4,
+   "decks_semaine": 4,
+   "fame_semaine": 900,
    "repa_semaine": 0
   },
   {
    "tag": "#CR9QPGL2",
    "nom": "Mizot",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1300,
    "repa_semaine": 0
   },
   {
    "tag": "#UYLCQQ29L",
    "nom": "mLA",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 650,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1150,
    "repa_semaine": 0
   },
   {
    "tag": "#CCLR2008Q",
    "nom": "MLAgoat1",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 550,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 950,
    "repa_semaine": 0
   },
   {
@@ -370,9 +370,9 @@
    "tag": "#2YQGJP8VP",
    "nom": "Venom",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 5,
-   "fame_semaine": 1000,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1400,
    "repa_semaine": 0
   },
   {
@@ -415,9 +415,9 @@
    "tag": "#VQGL9QRYP",
    "nom": "♡YT: @layla-cr",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
