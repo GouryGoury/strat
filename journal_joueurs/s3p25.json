@@ -3,8 +3,8 @@
  "section": 3,
  "periode": 25,
  "colisee": true,
- "maj": "2027-01-01T23:00:59+00:00",
- "reste_min": 644,
+ "maj": "2027-01-02T09:05:08+00:00",
+ "reste_min": 39,
  "joueurs": [
   {
    "tag": "#GV90YRQCV",
@@ -46,9 +46,9 @@
    "tag": "#VQU02QPY",
    "nom": "bAtbXn",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 700,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1500,
    "repa_semaine": 0
   },
   {
@@ -82,18 +82,18 @@
    "tag": "#99VVVPLUG",
    "nom": "donovanlebgdu84",
    "membre": true,
-   "joues": 1,
-   "decks_semaine": 5,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1100,
    "repa_semaine": 0
   },
   {
    "tag": "#YRPRG8URL",
    "nom": "drembow",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1450,
    "repa_semaine": 0
   },
   {
@@ -208,9 +208,9 @@
    "tag": "#VPQ00UCP2",
    "nom": "Lennybar2",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 400,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 800,
    "repa_semaine": 0
   },
   {
@@ -271,9 +271,9 @@
    "tag": "#88900UJ8L",
    "nom": "nomekops",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 400,
+   "joues": 3,
+   "decks_semaine": 7,
+   "fame_semaine": 1000,
    "repa_semaine": 0
   },
   {
@@ -316,9 +316,9 @@
    "tag": "#8VQQ0LC9",
    "nom": "shouls64",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 500,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1150,
    "repa_semaine": 0
   },
   {
@@ -343,9 +343,9 @@
    "tag": "#9LGLUURCJ",
    "nom": "Tonton Viou",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1350,
    "repa_semaine": 0
   },
   {
@@ -406,9 +406,9 @@
    "tag": "#82GV8P0PJ",
    "nom": "yumi",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 800,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1700,
    "repa_semaine": 0
   },
   {
@@ -424,9 +424,9 @@
    "tag": "#LRRYCL8L",
    "nom": "⚡️Raptor⚡️",
    "membre": true,
-   "joues": 0,
-   "decks_semaine": 4,
-   "fame_semaine": 900,
+   "joues": 4,
+   "decks_semaine": 8,
+   "fame_semaine": 1500,
    "repa_semaine": 0
   }
  ]
